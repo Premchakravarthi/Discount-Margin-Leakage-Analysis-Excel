@@ -1,6 +1,6 @@
 # 📊 Discount & Margin Leakage Analysis (Excel Financial & Pricing Analytics)
 
-![Executive Dashboard](Executive_Dashboard.png)
+![Executive Dashboard](Executive_Dashboard_1.1.png)
 
 ## 1. Business Problem
 High top-line sales volume frequently masks severe bottom-line margin erosion caused by unmonitored discounting. In this project, I analyzed **2,500 retail and B2B transactions** across 3 product categories, 17 sub-categories, and 4 sales regions to answer three critical commercial questions:
